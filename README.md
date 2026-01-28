@@ -82,9 +82,9 @@ Trained and evaluated multiple models:
 
 | Model | Accuracy | Precision | Recall |
 |------|----------|-----------|--------|
-| Logistic Regression | 0.79 | 0.75 | 0.71 |
-| Decision Tree | 0.77 | 0.72 | 0.69 |
-| Random Forest | 0.82 | 0.80 | 0.75 |
+| Logistic Regression | 0.88 | 0.89 | 0.96 |
+| Decision Tree | 0.89 | 0.89 | 0.99 |
+| Random Forest | 0.89 | 0.88 | 0.99 |
 
 **Selected Model:** Random Forest  
 (Best balance of performance and stability)
